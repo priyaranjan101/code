@@ -1,57 +1,65 @@
 /**
- * Note: The returned array must be malloced, assume caller calls free().
+ * Note: The returned array must be malloced,
+ * assume caller calls free().
  */
 int* sortedSquares(int* nums, int numsSize, int* returnSize) {
 
-    int* a = (int*)malloc(numsSize * sizeof(int));
-    int* b = (int*)malloc(numsSize * sizeof(int));
-    int p = 0, q = 0, i=0, temp;
-    while (i < numsSize) {
-        if (nums[i] < 0){
-            a[p] = nums[i]; i++;
-        p++;}
-        else {
-            b[q] = nums[i]; i++;
-            q++;
+    long long* a = (long long*)malloc(numsSize * sizeof(long long));
+    long long* b = (long long*)malloc(numsSize * sizeof(long long));
+
+    int p = 0, q = 0;
+    long long temp;
+
+
+    for (int i = 0; i < numsSize; i++) {
+        if (nums[i] >= 0) {
+            a[p++] = nums[i];
+        } else {
+            b[q++] = nums[i];
         }
     }
-    for (int i = 0; i < q; i++) {
-        b[i] = b[i] * b[i];
-    }
-    for (int i = 0; i < p; i++) {
+
+   
+    for (int i = 0; i < p; i++)
         a[i] = a[i] * a[i];
-    }
-    for (int i = 0; i < p - 1; i++) {
 
-        for (int j = 0; j < p - i - 1; j++) {
+  
+    for (int i = 0; i < q; i++)
+        b[i] = b[i] * b[i];
 
-            if (a[j] > a[j + 1]) {
-                temp = a[j];
-                a[j] = a[j + 1];
-                a[j + 1] = temp;
+    
+    for (int i = 0; i < q - 1; i++) {
+        for (int j = 0; j < q - i - 1; j++) {
+            if (b[j] > b[j + 1]) {
+                temp = b[j];
+                b[j] = b[j + 1];
+                b[j + 1] = temp;
             }
         }
     }
-    
 
-    int* c = (int*)malloc((p + q) * sizeof(int));
-    int x = 0, y = 0, k = 0;
-    while (x < p && y < q) {
-        if (a[x] < b[y])
-            c[k++] = a[x++];
+ 
+    int i = 0, j = 0, k = 0;
 
+    int* c = (int*)malloc(numsSize * sizeof(int));
+
+    while (i < p && j < q) {
+        if (a[i] < b[j])
+            c[k++] = a[i++];
         else
-            c[k++] = b[y++];
-    }
-    while (x< p) {
-        c[k++] = a[x++];
-    }
-    while (y< q) {
-        c[k++] = b[y++];
+            c[k++] = b[j++];
     }
 
-* returnSize = numsSize;
-free(a);
-free(b);
-return c;
+    while (i < p)
+        c[k++] = a[i++];
+
+    while (j < q)
+        c[k++] = b[j++];
+
+    *returnSize = numsSize;
+
+    free(a);
+    free(b);
+
+    return c;
 }
