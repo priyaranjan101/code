@@ -6,14 +6,13 @@
  * };
  */
 struct ListNode* deleteDuplicates(struct ListNode* head) {
-    struct ListNode *new;
-    new=head;
-    while(new!=NULL && new->next!=NULL)
-    {
-        if(new->val==new->next->val)
-        new->next=new->next->next;
+     struct ListNode *temp=head;
+     while(temp!=NULL && temp->next!=NULL)
+     {
+        if(temp->next->val==temp->val)
+        temp->next=(temp->next)->next;
         else
-        new=new->next;
-    }
-    return head;
+        temp=temp->next;
+     }
+     return head;
 }
