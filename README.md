@@ -11,6 +11,7 @@ by priyaranjan
 | [0016-3sum-closest](https://github.com/priyaranjan101/code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/priyaranjan101/code/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyaranjan101/code/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyaranjan101/code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyaranjan101/code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/priyaranjan101/code/tree/master/0209-minimum-size-subarray-sum) |
@@ -24,6 +25,7 @@ by priyaranjan
 | [0016-3sum-closest](https://github.com/priyaranjan101/code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/priyaranjan101/code/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyaranjan101/code/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyaranjan101/code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyaranjan101/code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/priyaranjan101/code/tree/master/0977-squares-of-a-sorted-array) |
@@ -39,6 +41,7 @@ by priyaranjan
 | [0015-3sum](https://github.com/priyaranjan101/code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/priyaranjan101/code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/priyaranjan101/code/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/priyaranjan101/code/tree/master/0977-squares-of-a-sorted-array) |
 ## Sliding Window
 |  |
@@ -71,4 +74,12 @@ by priyaranjan
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/priyaranjan101/code/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
