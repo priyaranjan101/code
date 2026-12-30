@@ -11,6 +11,7 @@ by priyaranjan
 | [0016-3sum-closest](https://github.com/priyaranjan101/code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/priyaranjan101/code/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyaranjan101/code/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/priyaranjan101/code/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyaranjan101/code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyaranjan101/code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -25,6 +26,7 @@ by priyaranjan
 | [0016-3sum-closest](https://github.com/priyaranjan101/code/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/priyaranjan101/code/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyaranjan101/code/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/priyaranjan101/code/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/priyaranjan101/code/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyaranjan101/code/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyaranjan101/code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
