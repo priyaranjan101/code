@@ -17,6 +17,7 @@ by priyaranjan
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyaranjan101/code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/priyaranjan101/code/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/priyaranjan101/code/tree/master/0219-contains-duplicate-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/priyaranjan101/code/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/priyaranjan101/code/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/priyaranjan101/code/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/priyaranjan101/code/tree/master/1004-max-consecutive-ones-iii) |
@@ -54,6 +55,7 @@ by priyaranjan
 | [0209-minimum-size-subarray-sum](https://github.com/priyaranjan101/code/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/priyaranjan101/code/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/priyaranjan101/code/tree/master/0424-longest-repeating-character-replacement) |
+| [0643-maximum-average-subarray-i](https://github.com/priyaranjan101/code/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/priyaranjan101/code/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/priyaranjan101/code/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
